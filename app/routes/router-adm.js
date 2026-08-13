@@ -171,5 +171,3 @@ router.get("/adm-cliente-del", (req, res) => {
 
 
 module.exports = router;
-
-/* Murillo Aires */
